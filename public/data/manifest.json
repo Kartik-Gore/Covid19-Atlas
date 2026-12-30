@@ -1,0 +1,122 @@
+{
+  "url": "https://catalog.ourworldindata.org/garden/covid/latest/compact/compact.csv",
+  "metadata": "https://catalog.ourworldindata.org/garden/covid/latest/compact/compact.meta.json",
+  "retrievalUTC": "2026-12-30T09:34:14.299415+00:00",
+  "sha256": "c8f1328cd7f62d586c8db36356b7ba5581860b0b1ddf8751d07a665d21050d48",
+  "version": "b32ad56aaec0c2427a0c06d30599a31e",
+  "fields": {
+    "new_cases": {
+      "unit": "cases",
+      "definition": "New confirmed cases of COVID-19. Counts can include probable cases, where reported. In rare cases where our source reports a negative daily change due to a data correction, we set this metric to NA.",
+      "sources": [
+        {
+          "name": "World Health Organization",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://data.who.int/dashboards/covid19/"
+          },
+          "citation": "COVID-19 Dashboard"
+        }
+      ]
+    },
+    "new_deaths": {
+      "unit": "deaths",
+      "definition": "New deaths attributed to COVID-19. Counts can include probable deaths, where reported.",
+      "sources": [
+        {
+          "name": "World Health Organization",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://data.who.int/dashboards/covid19/"
+          },
+          "citation": "COVID-19 Dashboard"
+        }
+      ]
+    },
+    "people_fully_vaccinated": {
+      "unit": "people",
+      "definition": "Total number of people who received all doses prescribed by the initial vaccination protocol.",
+      "sources": [
+        {
+          "name": "Official data collated by Our World in Data",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://ourworldindata.org/faqs#can-i-use-or-reproduce-your-data"
+          },
+          "citation": "COVID-19, vaccinations"
+        },
+        {
+          "name": "World Health Organisation",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://data.who.int/dashboards/covid19"
+          },
+          "citation": "COVID-19, vaccinations (WHO)"
+        }
+      ]
+    },
+    "hosp_patients": {
+      "unit": "patients",
+      "definition": "Number of COVID-19 patients in hospital on a given day.",
+      "sources": [
+        {
+          "name": "Official data collated by Our World in Data",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://ourworldindata.org/faqs#can-i-use-or-reproduce-your-data"
+          },
+          "citation": "COVID-19, hospitalisations"
+        }
+      ]
+    },
+    "population": {
+      "unit": "people",
+      "definition": "Population by country, available from 10,000 BCE to 2100, based on data and estimates from different sources.",
+      "sources": [
+        {
+          "name": "Various sources",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          "citation": "Population based on various sources (2024)"
+        }
+      ]
+    }
+  },
+  "raw": 643812,
+  "clean": 643812,
+  "rejected": 0,
+  "exact": 0,
+  "conflicts": 0,
+  "unmapped": 0,
+  "exceptions": 0,
+  "start": "2020-01-01",
+  "end": "2026-12-13",
+  "build": "2026-12-30",
+  "path": "sql",
+  "asset": "c8f1328cd7f6",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "columns": [
+    "code",
+    "week",
+    "cases",
+    "deaths",
+    "revisions",
+    "vaccinated",
+    "vaccinatedAge",
+    "hospital",
+    "hospitalAge",
+    "known",
+    "paired",
+    "insideYear"
+  ]
+}

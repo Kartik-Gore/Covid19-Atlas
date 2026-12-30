@@ -1,0 +1,74 @@
+Selected year = SELECTEDVALUE(Period[Year],2021)
+
+Total reports = VAR Y = [Selected year] RETURN CALCULATE(SUM(Weekly[deaths]), KEEPFILTERS('Calendar'[Year]=Y))
+
+Case reports = VAR Y = [Selected year] RETURN CALCULATE(SUM(Weekly[cases]), KEEPFILTERS('Calendar'[Year]=Y))
+
+Intervals = VAR Y = [Selected year] RETURN CALCULATE(COUNTROWS(Weekly), KEEPFILTERS('Calendar'[Year]=Y))
+
+Observed = VAR Y = [Selected year] RETURN CALCULATE(SUM(Weekly[paired]), KEEPFILTERS('Calendar'[Year]=Y))
+
+Missing weeks = [Intervals]-[Observed]
+
+Coverage = DIVIDE([Observed],[Intervals])
+
+Negative days = VAR Y = [Selected year] RETURN CALCULATE(SUM(Weekly[revisions]), KEEPFILTERS('Calendar'[Year]=Y))
+
+Cadence = VAR Y = [Selected year] RETURN CALCULATE(MIN(Weekly[known]), KEEPFILTERS('Calendar'[Year]=Y))
+
+Qualified = INT([Coverage]>=0.9 && [Cadence]=1 && [Case reports]>0 && MAX(Country[population])>0)
+
+Eligible = CALCULATE([Qualified],REMOVEFILTERS('Calendar'))
+
+Country count = SUMX(VALUES(Country[code]),[Eligible])
+
+Period deaths = SUMX(FILTER(VALUES(Country[code]),[Eligible]=1),[Total reports])
+
+Period cases = SUMX(FILTER(VALUES(Country[code]),[Eligible]=1),[Case reports])
+
+Reference population = SUMX(FILTER(VALUES(Country[code]),[Eligible]=1),CALCULATE(MAX(Country[population])))
+
+Deaths per million = DIVIDE([Period deaths]*1000000,[Reference population])
+
+Total rank = IF(HASONEVALUE(Country[code]) && [Eligible]=1,RANKX(FILTER(ALLSELECTED(Country),[Eligible]=1),[Period deaths],,DESC,Dense))
+
+Rate rank = IF(HASONEVALUE(Country[code]) && [Eligible]=1,RANKX(FILTER(ALLSELECTED(Country),[Eligible]=1),[Deaths per million],,DESC,Dense))
+
+Rank shift = [Total rank]-[Rate rank]
+
+Highlight mark = IF(SELECTEDVALUE(Country[country])=SELECTEDVALUE(Highlight[country],"India"),"●","")
+
+Previous deaths = VAR Y=[Selected year]-1 RETURN CALCULATE([Period deaths],REMOVEFILTERS(Period),Period[Year]=Y)
+
+Annual change = IF([Previous deaths]>0 && [Country count]>0,DIVIDE([Period deaths]-[Previous deaths],[Previous deaths]))
+
+Cutoff = VAR Y = [Selected year] RETURN CALCULATE(MAX('Calendar'[week]), KEEPFILTERS('Calendar'[Year]=Y))
+
+Vaccine age = VAR D=[Cutoff] RETURN IF(HASONEVALUE(Country[code]),CALCULATE(MAX(Weekly[vaccinatedAge]),Weekly[week]=D))
+
+Vaccine date = IF(NOT ISBLANK([Vaccine age]),[Cutoff]-[Vaccine age])
+
+Vaccine stale = IF(ISBLANK([Vaccine age]),"Missing",IF([Vaccine age]>28,"Stale","Current"))
+
+Vaccine snapshot = VAR D=[Cutoff] RETURN IF([Vaccine stale]="Current",CALCULATE(MAX(Weekly[vaccinated]),Weekly[week]=D))
+
+Hospital age = VAR D=[Cutoff] RETURN IF(HASONEVALUE(Country[code]),CALCULATE(MAX(Weekly[hospitalAge]),Weekly[week]=D))
+
+Hospital date = IF(NOT ISBLANK([Hospital age]),[Cutoff]-[Hospital age])
+
+Hospital stale = IF(ISBLANK([Hospital age]),"Missing",IF([Hospital age]>6,"Stale","Current"))
+
+Hospital snapshot = VAR D=[Cutoff] RETURN IF([Hospital stale]="Current",CALCULATE(MAX(Weekly[hospital]),Weekly[week]=D))
+
+Protocol coverage = DIVIDE([Vaccine snapshot],MAX(Country[population]))
+
+Report title = "COVID-19 Atlas   /   " & FORMAT([Selected year],"0") & "   •   ≥90% paired"
+
+Peer deaths = VAR Y=[Selected year]
+VAR S=IF(ISFILTERED(Peers[country]),1,0)
+VAR P=TOPN(3,FILTER(ALLSELECTED(Peers),S=1 || Peers[code] IN {"USA","BRA"}),Peers[country],ASC)
+VAR GroupCodes=UNION(ROW("id","IND"),SELECTCOLUMNS(P,"id",Peers[code]))
+VAR ValidWeeks=FILTER(VALUES('Calendar'[week]), CALCULATE(SUM(Weekly[paired]),REMOVEFILTERS(Country),TREATAS(GroupCodes,Country[code]),'Calendar'[Year]=Y)=COUNTROWS(GroupCodes))
+RETURN IF(SELECTEDVALUE(Country[code]) IN GroupCodes && [Eligible]=1,CALCULATE([Total reports],ValidWeeks))
+
+Peer rate = DIVIDE([Peer deaths]*1000000,MAX(Country[population]))

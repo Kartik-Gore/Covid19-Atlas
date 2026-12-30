@@ -1,0 +1,8 @@
+EVALUATE
+FILTER(
+ SUMMARIZECOLUMNS(Country[code],
+  "Cases",[Period cases],"Deaths",[Period deaths],
+  "Per million",[Deaths per million],"Count rank",[Total rank],
+  "Rate rank",[Rate rank],"Shift",[Rank shift]),
+ Country[code] IN {"IND","BRA","USA"})
+ORDER BY Country[code]

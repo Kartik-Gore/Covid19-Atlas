@@ -1,0 +1,263 @@
+country,code,continent,kind,numeric
+Afghanistan,AFG,Asia,Country,4.0
+Africa,OWID_AFR,,Region,
+Albania,ALB,Europe,Country,8.0
+Algeria,DZA,Africa,Country,12.0
+American Samoa,ASM,Oceania,Territory,16.0
+Andorra,AND,Europe,Country,20.0
+Angola,AGO,Africa,Country,24.0
+Anguilla,AIA,North America,Territory,660.0
+Antigua and Barbuda,ATG,North America,Country,28.0
+Argentina,ARG,South America,Country,32.0
+Armenia,ARM,Asia,Country,51.0
+Aruba,ABW,North America,Territory,533.0
+Asia,OWID_ASI,,Region,
+Asia excl. China,,,Aggregate,
+Australia,AUS,Oceania,Country,36.0
+Austria,AUT,Europe,Country,40.0
+Azerbaijan,AZE,Asia,Country,31.0
+Bahamas,BHS,North America,Country,44.0
+Bahrain,BHR,Asia,Country,48.0
+Bangladesh,BGD,Asia,Country,50.0
+Barbados,BRB,North America,Country,52.0
+Belarus,BLR,Europe,Country,112.0
+Belgium,BEL,Europe,Country,56.0
+Belize,BLZ,North America,Country,84.0
+Benin,BEN,Africa,Country,204.0
+Bermuda,BMU,North America,Territory,60.0
+Bhutan,BTN,Asia,Country,64.0
+Bolivia,BOL,South America,Country,68.0
+Bonaire Sint Eustatius and Saba,BES,North America,Territory,535.0
+Bosnia and Herzegovina,BIH,Europe,Country,70.0
+Botswana,BWA,Africa,Country,72.0
+Brazil,BRA,South America,Country,76.0
+British Virgin Islands,VGB,North America,Territory,92.0
+Brunei,BRN,Asia,Country,96.0
+Bulgaria,BGR,Europe,Country,100.0
+Burkina Faso,BFA,Africa,Country,854.0
+Burundi,BDI,Africa,Country,108.0
+Cambodia,KHM,Asia,Country,116.0
+Cameroon,CMR,Africa,Country,120.0
+Canada,CAN,North America,Country,124.0
+Cape Verde,CPV,Africa,Country,132.0
+Cayman Islands,CYM,North America,Territory,136.0
+Central African Republic,CAF,Africa,Country,140.0
+Chad,TCD,Africa,Country,148.0
+Chile,CHL,South America,Country,152.0
+China,CHN,Asia,Country,156.0
+Colombia,COL,South America,Country,170.0
+Comoros,COM,Africa,Country,174.0
+Congo,COG,Africa,Country,178.0
+Cook Islands,COK,Oceania,Territory,184.0
+Costa Rica,CRI,North America,Country,188.0
+Cote d'Ivoire,CIV,Africa,Country,384.0
+Croatia,HRV,Europe,Country,191.0
+Cuba,CUB,North America,Country,192.0
+Curacao,CUW,North America,Territory,531.0
+Cyprus,CYP,Europe,Country,196.0
+Czechia,CZE,Europe,Country,203.0
+Democratic Republic of Congo,COD,Africa,Country,180.0
+Denmark,DNK,Europe,Country,208.0
+Djibouti,DJI,Africa,Country,262.0
+Dominica,DMA,North America,Country,212.0
+Dominican Republic,DOM,North America,Country,214.0
+East Timor,TLS,Asia,Country,626.0
+Ecuador,ECU,South America,Country,218.0
+Egypt,EGY,Africa,Country,818.0
+El Salvador,SLV,North America,Country,222.0
+England,,,Subnational,
+England and Wales,,,Subnational,
+Equatorial Guinea,GNQ,Africa,Country,226.0
+Eritrea,ERI,Africa,Country,232.0
+Estonia,EST,Europe,Country,233.0
+Eswatini,SWZ,Africa,Country,748.0
+Ethiopia,ETH,Africa,Country,231.0
+Europe,OWID_EUR,,Region,
+European Union (27),OWID_EU27,,Aggregate,
+Falkland Islands,FLK,South America,Territory,238.0
+Faroe Islands,FRO,Europe,Territory,234.0
+Fiji,FJI,Oceania,Country,242.0
+Finland,FIN,Europe,Country,246.0
+France,FRA,Europe,Country,250.0
+French Guiana,GUF,South America,Territory,254.0
+French Polynesia,PYF,Oceania,Territory,258.0
+Gabon,GAB,Africa,Country,266.0
+Gambia,GMB,Africa,Country,270.0
+Georgia,GEO,Asia,Country,268.0
+Germany,DEU,Europe,Country,276.0
+Ghana,GHA,Africa,Country,288.0
+Gibraltar,GIB,Europe,Territory,292.0
+Greece,GRC,Europe,Country,300.0
+Greenland,GRL,North America,Territory,304.0
+Grenada,GRD,North America,Country,308.0
+Guadeloupe,GLP,North America,Territory,312.0
+Guam,GUM,Oceania,Territory,316.0
+Guatemala,GTM,North America,Country,320.0
+Guernsey,GGY,Europe,Territory,831.0
+Guinea,GIN,Africa,Country,324.0
+Guinea-Bissau,GNB,Africa,Country,624.0
+Guyana,GUY,South America,Country,328.0
+Haiti,HTI,North America,Country,332.0
+High-income countries,,,Aggregate,
+Honduras,HND,North America,Country,340.0
+Hong Kong,HKG,Asia,Territory,344.0
+Hungary,HUN,Europe,Country,348.0
+Iceland,ISL,Europe,Country,352.0
+India,IND,Asia,Country,356.0
+Indonesia,IDN,Asia,Country,360.0
+Iran,IRN,Asia,Country,364.0
+Iraq,IRQ,Asia,Country,368.0
+Ireland,IRL,Europe,Country,372.0
+Isle of Man,IMN,Europe,Territory,833.0
+Israel,ISR,Asia,Country,376.0
+Italy,ITA,Europe,Country,380.0
+Jamaica,JAM,North America,Country,388.0
+Japan,JPN,Asia,Country,392.0
+Jersey,JEY,Europe,Territory,832.0
+Jordan,JOR,Asia,Country,400.0
+Kazakhstan,KAZ,Asia,Country,398.0
+Kenya,KEN,Africa,Country,404.0
+Kiribati,KIR,Oceania,Country,296.0
+Kosovo,OWID_KOS,Europe,Other area,
+Kuwait,KWT,Asia,Country,414.0
+Kyrgyzstan,KGZ,Asia,Country,417.0
+Laos,LAO,Asia,Country,418.0
+Latvia,LVA,Europe,Country,428.0
+Lebanon,LBN,Asia,Country,422.0
+Lesotho,LSO,Africa,Country,426.0
+Liberia,LBR,Africa,Country,430.0
+Libya,LBY,Africa,Country,434.0
+Liechtenstein,LIE,Europe,Country,438.0
+Lithuania,LTU,Europe,Country,440.0
+Low-income countries,,,Aggregate,
+Lower-middle-income countries,,,Aggregate,
+Luxembourg,LUX,Europe,Country,442.0
+Macao,MAC,Asia,Territory,446.0
+Madagascar,MDG,Africa,Country,450.0
+Malawi,MWI,Africa,Country,454.0
+Malaysia,MYS,Asia,Country,458.0
+Maldives,MDV,Asia,Country,462.0
+Mali,MLI,Africa,Country,466.0
+Malta,MLT,Europe,Country,470.0
+Marshall Islands,MHL,Oceania,Country,584.0
+Martinique,MTQ,North America,Territory,474.0
+Mauritania,MRT,Africa,Country,478.0
+Mauritius,MUS,Africa,Country,480.0
+Mayotte,MYT,Africa,Territory,175.0
+Mexico,MEX,North America,Country,484.0
+Micronesia (country),FSM,Oceania,Country,583.0
+Moldova,MDA,Europe,Country,498.0
+Monaco,MCO,Europe,Country,492.0
+Mongolia,MNG,Asia,Country,496.0
+Montenegro,MNE,Europe,Country,499.0
+Montserrat,MSR,North America,Territory,500.0
+Morocco,MAR,Africa,Country,504.0
+Mozambique,MOZ,Africa,Country,508.0
+Myanmar,MMR,Asia,Country,104.0
+Namibia,NAM,Africa,Country,516.0
+Nauru,NRU,Oceania,Country,520.0
+Nepal,NPL,Asia,Country,524.0
+Netherlands,NLD,Europe,Country,528.0
+New Caledonia,NCL,Oceania,Territory,540.0
+New Zealand,NZL,Oceania,Country,554.0
+Nicaragua,NIC,North America,Country,558.0
+Niger,NER,Africa,Country,562.0
+Nigeria,NGA,Africa,Country,566.0
+Niue,NIU,Oceania,Territory,570.0
+North America,OWID_NAM,,Region,
+North Korea,PRK,Asia,Country,408.0
+North Macedonia,MKD,Europe,Country,807.0
+Northern Ireland,,,Subnational,
+Northern Mariana Islands,MNP,Oceania,Territory,580.0
+Norway,NOR,Europe,Country,578.0
+Oceania,OWID_OCE,,Region,
+Oman,OMN,Asia,Country,512.0
+Pakistan,PAK,Asia,Country,586.0
+Palau,PLW,Oceania,Country,585.0
+Palestine,PSE,Asia,Country,275.0
+Panama,PAN,North America,Country,591.0
+Papua New Guinea,PNG,Oceania,Country,598.0
+Paraguay,PRY,South America,Country,600.0
+Peru,PER,South America,Country,604.0
+Philippines,PHL,Asia,Country,608.0
+Pitcairn,PCN,Oceania,Territory,612.0
+Poland,POL,Europe,Country,616.0
+Portugal,PRT,Europe,Country,620.0
+Puerto Rico,PRI,North America,Territory,630.0
+Qatar,QAT,Asia,Country,634.0
+Reunion,REU,Africa,Territory,638.0
+Romania,ROU,Europe,Country,642.0
+Russia,RUS,Europe,Country,643.0
+Rwanda,RWA,Africa,Country,646.0
+Saint Barthelemy,BLM,North America,Territory,652.0
+Saint Helena,SHN,Africa,Territory,654.0
+Saint Kitts and Nevis,KNA,North America,Country,659.0
+Saint Lucia,LCA,North America,Country,662.0
+Saint Martin (French part),MAF,North America,Territory,663.0
+Saint Pierre and Miquelon,SPM,North America,Territory,666.0
+Saint Vincent and the Grenadines,VCT,North America,Country,670.0
+Samoa,WSM,Oceania,Country,882.0
+San Marino,SMR,Europe,Country,674.0
+Sao Tome and Principe,STP,Africa,Country,678.0
+Saudi Arabia,SAU,Asia,Country,682.0
+Scotland,,,Subnational,
+Senegal,SEN,Africa,Country,686.0
+Serbia,SRB,Europe,Country,688.0
+Seychelles,SYC,Africa,Country,690.0
+Sierra Leone,SLE,Africa,Country,694.0
+Singapore,SGP,Asia,Country,702.0
+Sint Maarten (Dutch part),SXM,North America,Territory,534.0
+Slovakia,SVK,Europe,Country,703.0
+Slovenia,SVN,Europe,Country,705.0
+Solomon Islands,SLB,Oceania,Country,90.0
+Somalia,SOM,Africa,Country,706.0
+South Africa,ZAF,Africa,Country,710.0
+South America,OWID_SAM,,Region,
+South Korea,KOR,Asia,Country,410.0
+South Sudan,SSD,Africa,Country,728.0
+Spain,ESP,Europe,Country,724.0
+Sri Lanka,LKA,Asia,Country,144.0
+Sudan,SDN,Africa,Country,729.0
+Summer Olympics 2020,,,Aggregate,
+Suriname,SUR,South America,Country,740.0
+Sweden,SWE,Europe,Country,752.0
+Switzerland,CHE,Europe,Country,756.0
+Syria,SYR,Asia,Country,760.0
+Taiwan,TWN,Asia,Country,158.0
+Tajikistan,TJK,Asia,Country,762.0
+Tanzania,TZA,Africa,Country,834.0
+Thailand,THA,Asia,Country,764.0
+Togo,TGO,Africa,Country,768.0
+Tokelau,TKL,Oceania,Territory,772.0
+Tonga,TON,Oceania,Country,776.0
+Transnistria,OWID_TRS,Europe,Other area,
+Trinidad and Tobago,TTO,North America,Country,780.0
+Tunisia,TUN,Africa,Country,788.0
+Turkey,TUR,Asia,Country,792.0
+Turkmenistan,TKM,Asia,Country,795.0
+Turks and Caicos Islands,TCA,North America,Territory,796.0
+Tuvalu,TUV,Oceania,Country,798.0
+Uganda,UGA,Africa,Country,800.0
+Ukraine,UKR,Europe,Country,804.0
+United Arab Emirates,ARE,Asia,Country,784.0
+United Kingdom,GBR,Europe,Country,826.0
+United States,USA,North America,Country,840.0
+United States Virgin Islands,VIR,North America,Territory,850.0
+Upper-middle-income countries,,,Aggregate,
+Uruguay,URY,South America,Country,858.0
+Uzbekistan,UZB,Asia,Country,860.0
+Vanuatu,VUT,Oceania,Country,548.0
+Vatican,VAT,Europe,Country,336.0
+Venezuela,VEN,South America,Country,862.0
+Vietnam,VNM,Asia,Country,704.0
+Wales,,,Subnational,
+Wallis and Futuna,WLF,Oceania,Territory,876.0
+Western Sahara,ESH,Africa,Territory,732.0
+Winter Olympics 2022,,,Aggregate,
+World,OWID_WRL,,World,
+World excl. China,,,Aggregate,
+World excl. China and South Korea,,,Aggregate,
+"World excl. China, South Korea, Japan and Singapore",,,Aggregate,
+Yemen,YEM,Asia,Country,887.0
+Zambia,ZMB,Africa,Country,894.0
+Zimbabwe,ZWE,Africa,Country,716.0

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "dd2bbb8d528755159c0e",
+  "displayName": "Country detail",
+  "displayOption": "FitToPage",
+  "height": 800,
+  "width": 1360,
+  "visibility": "HiddenInViewMode",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2e2c770e0b6857ef9535",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Country"
+              }
+            },
+            "Property": "country"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "004ee88c8b615a59a99d",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "96c4208c7a845667ad87",
+        "boundFilter": "2e2c770e0b6857ef9535",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Country"
+              }
+            },
+            "Property": "country"
+          }
+        }
+      }
+    ]
+  }
+}

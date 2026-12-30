@@ -1,0 +1,5 @@
+country,minPop,threshold,shift,n,i
+San Marino,0,0.90,128,186,1
+San Marino,0,1.00,125,180,1
+Trinidad and Tobago,1000000,0.90,70,154,1
+Trinidad and Tobago,1000000,1.00,68,150,1

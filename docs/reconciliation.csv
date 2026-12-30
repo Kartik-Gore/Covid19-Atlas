@@ -1,0 +1,4 @@
+code,cases,deaths,coverage,country,continent,numeric,population,rate,deathsRank,rateRank,shift,Python,SQL,Web JSON,Power BI
+IND,24462837,330247,1.0,India,Asia,356,1425423209,231.68347331153916,3,109,-106,passed,passed,passed,passed Desktop snapshot (2 dp)
+USA,31607419,450017,1.0,United States,North America,840,341534041,1317.6343965080775,1,33,-32,passed,passed,passed,passed Desktop snapshot (2 dp)
+BRA,14282762,422981,0.9803921568627451,Brazil,South America,76,210306411,2011.260607742481,2,15,-13,passed,passed,passed,passed Desktop snapshot (2 dp)

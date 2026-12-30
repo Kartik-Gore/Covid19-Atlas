@@ -1,0 +1,17 @@
+data/
+scratch/
+.venv/
+.pytest_cache/
+docs/
+excel/
+notebooks/
+powerbi/
+python/
+sql/
+tests/
+test-results/
+powerbi-ai-change-journal.json
+*.log
+.env*
+.next/
+node_modules/
