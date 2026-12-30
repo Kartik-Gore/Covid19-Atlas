@@ -13,8 +13,8 @@ Snapshot built 30 December 2026. Source records span 1 January 2020 through 13 D
 - [x] 9. Repository and deployment exclusions configured. Review all source-specific licensing when refreshing.
 - [x] 10. Local handoff with setup, refresh and deployment commands.
 
-## External or unverified
+## Release status
 
 - [ ] Power BI direct SQL refresh needs a trusted certificate. Declined the unencrypted option. The alternative Files connector is parameterized but untested. The default embedded snapshot and independent SQL Server pipeline both ran.
-- [ ] GitHub publication and Vercel deployment require a chosen authenticated destination and publishing authorization. No hosted URL or service embed.
+- [x] [GitHub](https://github.com/Kartik-Gore/covid19-atlas) connected to [Vercel production](https://covid19-atlas.vercel.app/). Four live Chrome checks passed across 1440, 768 and 375 px and all 17 data and download files matched the release after text line-ending normalization.
 - [ ] No comprehensive screen-reader or non-Chrome device lab testing. Desktop coverage and rankings are annual. Custom date ranges and sensitivity controls are on the web.

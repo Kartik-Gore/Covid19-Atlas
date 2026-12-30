@@ -1,5 +1,7 @@
 # COVID-19 Atlas
 
+[Explore the live atlas](https://covid19-atlas.vercel.app/) · [Rank Explorer](https://covid19-atlas.vercel.app/ranks) · [Technical walkthrough](https://covid19-atlas.vercel.app/project)
+
 **Kartik Gore** · B.Tech in Artificial Intelligence and Data Science
 
 Which countries change position most when reported deaths are divided by population? This historical atlas compares absolute and per-million ranks, tests sensitivity to small countries and shows why reporting gaps matter.
@@ -91,20 +93,17 @@ FROM atlas.Ranked WHERE yr=2021 GROUP BY continent;
 
 ## GitHub and Vercel
 
-1. Review tracked files with git status and git ls-files. Never add data/raw, the virtual environment, SQL credentials or .pbi caches. The app needs public/data, public/downloads and the root package lock. The project includes its own Git repository.
-2. After authorizing publication, create an empty GitHub repository named covid19-atlas if available. For GitHub CLI run the commands below. Choose private visibility for review.
-3. In Vercel choose Add New → Project, import that repository, select its root, use the Next.js preset, npm ci and npm run build. Leave output directory at the framework default. No environment secrets are needed. For a preview without a Git import use the CLI steps below from the same root. Choose a new project and avoid linking an unrelated site.
-4. Verify all seven routes, assets, CSV, copied links and responsive views on the assigned preview. Approve production separately. To update an imported repository push reviewed changes on a feature branch and inspect its preview before merging.
+The [GitHub repository](https://github.com/Kartik-Gore/covid19-atlas) is connected to [COVID-19 Atlas on Vercel](https://covid19-atlas.vercel.app/). Push a feature branch to generate a preview. Check the preview before merging into main, which deploys to production automatically.
+
+Vercel builds the repository root using the Next.js preset, the npm lockfile and npm run build. No environment secrets are required. Keep the local data pipeline directories outside deployment. The site requires public/data and public/downloads. Keep .vercelignore rules for local data anchored to avoid excluding those exports.
+
+To run the browser checks against production from PowerShell, use the following commands. This refreshes the website screenshots in docs.
 
 ```powershell
-gh auth login
-gh repo create covid19-atlas --private --source=. --remote=origin --push
-npx vercel login
-npx vercel link --project covid19-atlas
-npx vercel deploy
+$env:BASE_URL = 'https://covid19-atlas.vercel.app'
+node node_modules/@playwright/test/cli.js test
+Remove-Item Env:BASE_URL
 ```
-
-No repository or deployment URL is claimed. Add the verified repository link to the Project page after publication.
 
 ## Credits
 
