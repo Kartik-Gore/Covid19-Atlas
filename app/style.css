@@ -160,6 +160,12 @@ h1 {
   font-size: 14px;
   line-height: 1.95;
 }
+.by-links {
+  display: flex;
+  gap: 4px 18px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
 .tools {
   gap: clamp(15px, 2.4vw, 40px);
   border-block: 1px solid #becac6;
@@ -524,14 +530,14 @@ footer.shell {
     padding: 27px 0 18px;
   }
   .by {
-    display: flex;
-    align-items: center;
-    gap: 4px;
+    text-align: left;
     font-size: 12px;
     margin-top: 12px;
   }
+  .by-links {
+    justify-content: flex-start;
+  }
   .by a {
-    margin-left: auto;
     gap: 3px;
   }
   .tools {

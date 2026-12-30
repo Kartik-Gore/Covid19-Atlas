@@ -139,6 +139,18 @@ function query(f: Filters) {
     if (f[k] !== defaults[k]) q.set(k, f[k]);
   return q.size ? "?" + q : "";
 }
+function RepositoryLink() {
+  return (
+    <a
+      href="https://github.com/Kartik-Gore/covid19-atlas"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      View on GitHub <ArrowUpRight size={15} aria-hidden="true" />
+    </a>
+  );
+}
+
 function Notes({ project }: { project: boolean }) {
   return (
     <article className="notes">
@@ -150,6 +162,7 @@ function Notes({ project }: { project: boolean }) {
             this historical comparison to show how one change in the denominator
             affects a country’s position.
           </p>
+          <RepositoryLink />
           <h2>Technical walkthrough</h2>
           <ol>
             <li>
@@ -405,10 +418,15 @@ export default function Atlas({ page }: { page: number }) {
               <h1>COVID-19 Atlas</h1>
             </div>
             <div className="by">
-              By <strong>Kartik Gore</strong>
-              <a href="/project">
-                Technical walkthrough <ArrowUpRight size={15} />
-              </a>
+              <span>
+                By <strong>Kartik Gore</strong>
+              </span>
+              <div className="by-links">
+                <a href="/project">
+                  Technical walkthrough <ArrowUpRight size={15} />
+                </a>
+                <RepositoryLink />
+              </div>
             </div>
           </div>
         ) : (
@@ -864,6 +882,7 @@ export default function Atlas({ page }: { page: number }) {
         Historical snapshot · OWID / WHO · Observations {manifest.start} –{" "}
         {manifest.end} · Built {manifest.build}
         <a href="/methodology">Methods & limitations ↗</a>
+        <RepositoryLink />
       </footer>
     </>
   );

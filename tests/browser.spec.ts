@@ -16,6 +16,17 @@ for (const width of [1440, 768, 375])
     ]) {
       const r = await page.goto("/" + route);
       expect(r?.status()).toBe(200);
+      const github = "https://github.com/Kartik-Gore/covid19-atlas";
+      await expect(
+        page.locator("footer").getByRole("link", { name: "View on GitHub" }),
+      ).toHaveAttribute("href", github);
+      if (route === "" || route === "project") {
+        const source = page
+          .getByRole("main")
+          .getByRole("link", { name: "View on GitHub" });
+        await expect(source).toBeVisible();
+        await expect(source).toHaveAttribute("href", github);
+      }
       if (!["methodology", "project"].includes(route))
         await expect(page.locator(".context")).toContainText(
           "51 complete weeks",
