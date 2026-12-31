@@ -1,4 +1,5 @@
 "use client";
+import { Interpretation, RankingTip } from "./ranking-tip";
 import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect } from "react";
@@ -232,6 +233,17 @@ function Notes({ project }: { project: boolean }) {
             summed counts by summed population. Rank 1 is highest. Equal values
             share a rank, and subtracting the rate rank from the total rank
             gives the shift.
+          </p>
+          <Interpretation />
+          <p>
+            For example, a country can rank high by total deaths because it has
+            many residents. A lower rank per million compares the same deaths
+            against a larger population. Neither rank measures quality of care.
+          </p>
+          <p>
+            Paired coverage is the share of complete weeks with both case and
+            death reports. A missing report is not a zero. On the India page,
+            totals use only weeks shared by all selected countries.
           </p>
           <h2>Where the comparison stops</h2>
           <p>
@@ -604,7 +616,12 @@ export default function Atlas({ page }: { page: number }) {
                             {metric} and <strong>#{focus.b}</strong> per million
                             across {good.length} countries.
                           </p>
-                          <div className="comparison">
+                          <div
+                            className="comparison"
+                            data-rank={focus.code}
+                            tabIndex={0}
+                            aria-label="Ranking calculation"
+                          >
                             <div>
                               <span>Total {metric}</span>
                               <strong>{fmt(focus.total)}</strong>
@@ -636,6 +653,17 @@ export default function Atlas({ page }: { page: number }) {
                       {rows.length - good.length} outside ranking · {f.coverage}
                       % paired coverage required
                     </div>
+                    {!care && !quality && (
+                      <>
+                        <RankingTip
+                          rows={good}
+                          spine={spine}
+                          metric={metric}
+                          india={india}
+                        />
+                        <Interpretation />
+                      </>
+                    )}
                     {page === 1 && (
                       <section>
                         <div className="sectionhead">
@@ -833,7 +861,12 @@ export default function Atlas({ page }: { page: number }) {
                                 }
                               >
                                 <td>
-                                  <button onClick={() => pick(r.code)}>
+                                  <button
+                                    data-rank={
+                                      care || quality ? undefined : r.code
+                                    }
+                                    onClick={() => pick(r.code)}
+                                  >
                                     {r.country}
                                   </button>
                                 </td>

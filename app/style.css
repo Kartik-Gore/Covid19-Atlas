@@ -617,3 +617,39 @@ footer.shell {
     animation: none !important;
   }
 }
+
+.ranking-tip {
+  position: fixed;
+  z-index: 100;
+  pointer-events: none;
+  background: var(--ink);
+  color: white;
+  font-size: 13px;
+  line-height: 1.6;
+  width: min(330px, calc(100vw - 16px));
+  padding: 14px 16px;
+  border-radius: 12px;
+  box-shadow: 0 8px 26px #142f4133;
+  font-variant-numeric: tabular-nums;
+}
+.ranking-tip strong {
+  font-size: 16px;
+  color: #a9eee3;
+}
+.ranking-tip .formula {
+  border-top: 1px solid #ffffff40;
+  padding-top: 6px;
+  margin-top: 6px;
+}
+.interpretation {
+  background: #e8f3ef;
+  border-left: 3px solid var(--teal);
+  padding: 12px 16px;
+  margin: 14px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.interpretation strong {
+  display: block;
+  color: var(--teal);
+}

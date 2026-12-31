@@ -80,6 +80,7 @@ export function World({
             <path
               key={i}
               d={d}
+              data-rank={r?.code}
               stroke="#fffcf6"
               strokeWidth=".65"
               fill={
@@ -93,11 +94,7 @@ export function World({
               onClick={() => r && pick(r.code)}
               style={{ cursor: r ? "pointer" : "default" }}
             >
-              <title>
-                {r
-                  ? r.country + " · " + fmt(r.rate, 1)
-                  : "Outside cohort or unavailable"}
-              </title>
+              {!r && <title>Outside cohort or unavailable</title>}
             </path>
           );
         })}
@@ -173,6 +170,7 @@ export function Slope({
           return (
             <g
               key={r.code}
+              data-rank={r.code}
               tabIndex={0}
               role="button"
               aria-label={r.country + " rank " + r.a + " to " + r.b}
@@ -190,10 +188,6 @@ export function Slope({
                 fontSize: 15,
               }}
             >
-              <title>
-                {r.country} · {fmt(r.total)} reported · {fmt(r.rate, 1)} per
-                million
-              </title>
               <line
                 x1="332"
                 x2="755"
@@ -223,7 +217,7 @@ export function Slope({
       </svg>
       <div className="paired">
         {left.map((x) => (
-          <button key={x.code} onClick={() => pick(x.code)}>
+          <button data-rank={x.code} key={x.code} onClick={() => pick(x.code)}>
             {x.country}
             <strong>
               #{x.a} → #{x.b}
@@ -232,8 +226,10 @@ export function Slope({
         ))}
       </div>
       <p className="muted">
-        Selected leaders, largest rises and highlight. Rows show order, spacing
-        is uniform. Ties share a dense rank. Positive change means closer to #1.
+        Hover, focus or tap a country for its population, reporting period and
+        calculation. Selected leaders, largest rises and highlight. Rows show
+        order, spacing is uniform. Ties share a dense rank. Positive change
+        means closer to #1.
       </p>
     </>
   );
